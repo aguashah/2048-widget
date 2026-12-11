@@ -1,5 +1,7 @@
 # ⊞ 2048//TILE — 2048 on your desktop
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=g2048)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 The sliding-tile puzzle: merge equal tiles until you reach 2048, then keep going. The board is saved, so a game survives reloads, sleep and reboot. No backend: the game runs entirely in the widget.

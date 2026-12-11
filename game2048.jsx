@@ -1,5 +1,5 @@
 // 2048//TILE — 2048 for Übersicht, same 230 × 314 panel as NOTE//PAD and TETRIS//GRID
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/2048-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/2048-widget).
 // No backend: the game runs entirely in the widget. Saved in ~/Library/Application Support/STUDYTERM/:
 //   2048-state.json (the board — survives reloads, sleep and reboot) · 2048-best (best score)
 //
